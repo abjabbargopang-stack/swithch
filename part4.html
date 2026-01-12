@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Document</title>
+</head>
+<body><script>
+let choice = prompt(
+  "Simple Calculator\n" +
+  "1. Addition\n" +
+  "2. Subtraction\n" +
+  "3. Multiplication\n" +
+  "4. Division\n" +
+  "Enter your choice (1-4):"
+);
+
+let num1 = parseFloat(prompt("Enter num1:"));
+let num2 = parseFloat(prompt("Enter num2:"));
+let result;
+
+switch (choice) {
+  case "1":
+    result = num1 + num2;
+    prompt("Result is: " + result);
+    break;
+
+  case "2":
+    result = num1 - num2;
+    prompt("Result is: " + result);
+    break;
+
+  case "3":
+    result = num1 * num2;
+    prompt("Result is: " + result);
+    break;
+
+  case "4":
+    if (num2 !== 0) {
+      result = num1 / num2;
+      prompt("Result is: " + result);
+    } else {
+      prompt("Error: Division by zero!");
+    }
+    break;
+
+  default:
+    prompt("Invalid choice!");
+}
+</script>
+</body>
+</html>
